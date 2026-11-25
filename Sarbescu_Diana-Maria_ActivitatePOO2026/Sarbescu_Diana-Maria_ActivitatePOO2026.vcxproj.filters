@@ -42,5 +42,14 @@
     <ClCompile Include="fable local seminar 6 .cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Curs 8 notite.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="seminar 8.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Seminar 9.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
